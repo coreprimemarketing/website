@@ -5,8 +5,71 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Under Renovation</title>
   <link rel="stylesheet" href="/style.css">
+  <style>
+    .renovation-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      background: #c62828;
+      color: #ffffff;
+      text-align: center;
+      padding: 1rem 1.25rem;
+      margin: 0 0 1.5rem;
+      border-radius: 6px;
+      font-family: system-ui, sans-serif;
+    }
+    .renovation-banner .banner-text {
+      flex: 1;
+    }
+    .renovation-banner img {
+      height: 72px;
+      width: auto;
+      max-width: 140px;
+      object-fit: contain;
+      background: #ffffff;
+      padding: 6px;
+      border-radius: 6px;
+    }
+    @media (max-width: 600px) {
+      .renovation-banner {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .renovation-banner .banner-text {
+        order: -1;
+        flex-basis: 100%;
+      }
+      .renovation-banner img {
+        height: 56px;
+      }
+    }
+    .renovation-banner strong {
+      display: block;
+      font-size: 1.5rem;
+      letter-spacing: 0.02em;
+    }
+    .renovation-banner p {
+      margin: 0.4rem 0 0;
+      font-size: 1.05rem;
+    }
+    .renovation-banner a {
+      color: #ffffff;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+  </style>
 </head>
 <body>
+  <div class="renovation-banner" role="alert">
+    <img src="coreprime.JPG" alt="CorePrime logo">
+    <div class="banner-text">
+      <strong>This website is currently under renovation.</strong>
+      <p>For enquiries, please call <a href="tel:+971542852000">+971 54 285 2000</a></p>
+    </div>
+    <img src="axios.jpeg" alt="Axios logo">
+  </div>
+
   <h1>CorePrime Marketing Management</h1>
   <h2>Connecting brands, people and opportunities</h2>
 
@@ -54,6 +117,8 @@
   <p>
     <strong>CorePrime Marketing Management</strong><br>
     Dubai, United Arab Emirates<br>
+    <strong>Contact No:</strong>
+    <a href="tel:+971542852000">+971 54 285 2000</a><br>
     <strong>Email:</strong>
     <a href="mailto:coreprimemarketing@gmail.com">coreprimemarketing@gmail.com</a><br>
     <strong>Website:</strong>
