@@ -1,0 +1,14 @@
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  max-width: 40rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  color: #1f2933;
+  background: #f7f9fb;
+}
+nav a { margin-right: 1rem; color: #0a58ca; }
+@media (prefers-color-scheme: dark) {
+  body { color: #e4e7eb; background: #12161b; }
+  nav a { color: #7db3ff; }
+}
