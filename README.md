@@ -1,16 +1,26 @@
-# React + Vite
+# CorePrime website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+The website is built with Vite and React and deployed to Cloudflare Workers as a static site.
 
-Currently, two official plugins are available:
+## Deploy from GitHub
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The workflow in `.github/workflows/deploy.yml` builds and deploys the site when changes are pushed to `main`. It can also be started manually from the repository's **Actions** tab.
 
-## React Compiler
+Before the first deployment:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Create a Cloudflare API token with permission to edit Workers and read the account settings.
+2. In the GitHub repository, open **Settings → Secrets and variables → Actions** and add:
+   - `CLOUDFLARE_API_TOKEN` — the API token.
+   - `CLOUDFLARE_ACCOUNT_ID` — the Cloudflare account ID.
+3. Push a commit to `main` or run **Deploy site** from the Actions tab.
 
-## Expanding the Oxlint configuration
+After deployment, the site is available at the Worker URL shown in the Cloudflare dashboard. A custom domain can be connected to the Worker there.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Local development
+
+```sh
+npm ci
+npm run dev
+```
+
+Build the production site with `npm run build`. The generated static files are written to `dist/` and deployed according to `wrangler.jsonc`.
