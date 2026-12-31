@@ -465,7 +465,7 @@ function Contact() {
               </div>
               <div>
                 <dt>Email</dt>
-                <dd className="contact-copyable">
+                <dd className="contact-copyable contact-email">
                   <a href={'mailto:' + EMAIL}>{EMAIL}</a>
                   <button type="button" className="contact-copy-button" aria-label="Copy email address" onClick={() => copy(EMAIL, 'Email')}>Copy</button>
                 </dd>
