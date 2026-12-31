@@ -117,7 +117,7 @@ const PRESETS = {
 };
 
 const INTRO_LENGTH = { assemble: 1500, rise: 1400, spin: 1800, none: 0 };
-const TILES = 8;
+const TILES = 3;
 const OVERLAP = 2.5;
 const DRAG_THRESHOLD = 5;
 const SPRING = 118;
@@ -176,6 +176,19 @@ const usePrefersReducedMotion = () => {
   return reduced;
 };
 
+const useIsMobile = () => {
+  const [mobile, setMobile] = useState(false);
+  useEffect(() => {
+    const query = window.matchMedia?.('(max-width: 620px), (pointer: coarse)');
+    if (!query) return undefined;
+    const update = () => setMobile(query.matches);
+    update();
+    query.addEventListener?.('change', update);
+    return () => query.removeEventListener?.('change', update);
+  }, []);
+  return mobile;
+};
+
 const CircularCarousel = ({
   items = DEFAULT_ITEMS,
   preset = 'cylinder',
@@ -217,6 +230,7 @@ const CircularCarousel = ({
   const tiltValue = tilt ?? layout.tilt;
   const curveValue = layout.billboard ? 0 : clamp(curve ?? layout.curve, 0, 1);
   const reduced = usePrefersReducedMotion();
+  const mobile = useIsMobile();
 
   const cardW = Math.max(40, cardWidth);
   const cardH = cardW / clamp(aspectRatio, 0.2, 5);
@@ -299,16 +313,16 @@ const CircularCarousel = ({
     perspective: layout.inward ? radius : (perspective ?? layout.perspective),
     cardW,
     cardH,
-    intro: reduced ? 'none' : intro in INTRO_LENGTH ? intro : 'rise',
-    autoplay: reduced ? 'off' : autoplay,
+    intro: reduced || mobile ? 'none' : intro in INTRO_LENGTH ? intro : 'rise',
+    autoplay: reduced || mobile ? 'off' : autoplay,
     speed,
     interval: Math.max(0.5, interval),
     draggable,
     momentum: clamp(momentum, 0, 1),
     snap,
     pauseOnHover,
-    parallax: reduced ? 0 : clamp(parallax, 0, 1),
-    stretch: reduced ? 0 : clamp(stretch, 0, 1),
+    parallax: reduced || mobile ? 0 : clamp(parallax, 0, 1),
+    stretch: reduced || mobile ? 0 : clamp(stretch, 0, 1),
     depthFade: clamp(depthFade, 0, 1),
     captions,
     reduced
@@ -583,7 +597,7 @@ const CircularCarousel = ({
           if (s.layout.billboard) transform += ` rotateY(${-(base + angle)}deg)`;
         }
         if (mod.lift) transform += s.axis === 'x' ? ` translateX(${mod.lift}px)` : ` translateY(${mod.lift}px)`;
-        card.style.transform = transform;
+        if (card.style.transform !== transform) card.style.transform = transform;
 
         const world = wrap(base + angle);
         const facing = Math.cos(world * TO_RAD);
