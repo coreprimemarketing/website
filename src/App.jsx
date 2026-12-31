@@ -2,7 +2,6 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import AnimatedContent from './components/AnimatedContent';
 import BorderGlow from './components/BorderGlow';
 import CircularCarousel from './components/CircularCarousel';
-import GlassSurface from './components/GlassSurface';
 import GradientText from './components/GradientText';
 import SpecularButton from './components/SpecularButton';
 import TechText from './components/TechText';
@@ -203,12 +202,10 @@ function Home() {
             </div>
           </AnimatedContent>
           <div className="glass-wrap">
-            <GlassSurface width="100%" height="auto" borderRadius={28} backgroundOpacity={0.08} displace={0.5} distortionScale={-120}>
-              <div className="quote">
-                <span className="label">In our words</span>
-                <p>Every organisation has a story to tell and an audience it wants to reach.</p>
-              </div>
-            </GlassSurface>
+            <div className="quote">
+              <span className="label">In our words</span>
+              <p>Every organisation has a story to tell and an audience it wants to reach.</p>
+            </div>
           </div>
         </div>
       </section>
