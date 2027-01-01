@@ -5,7 +5,7 @@ import CircularCarousel from './components/CircularCarousel';
 import GradientText from './components/GradientText';
 import SpecularButton from './components/SpecularButton';
 import TechText from './components/TechText';
-import heroImage from '../images/mainhero.jpg.jpg';
+import heroImage from '../images/mainhero.jpg';
 import alKaramaMap from '../images/al-karama-map.png';
 
 const GOLD = ['#f6ecd0', '#d9b56d', '#b8913f', '#f6ecd0'];
