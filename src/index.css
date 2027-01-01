@@ -137,13 +137,14 @@ a { color: inherit; }
 .site-menu-toggle:focus-visible,
 .site-contact:focus-visible,
 .site-links a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-.logo { flex: none; }
+.brand-logos { flex: none; display: flex; align-items: center; gap: 10px; min-width: 0; text-decoration: none; }
+.brand-logos img { display: block; width: auto; object-fit: contain; }
+.brand-logos .coreprime-logo { height: clamp(46px, 5vw, 58px); max-width: 88px; }
+.brand-logos .axios-logo { height: clamp(46px, 5vw, 58px); max-width: 46px; }
 .site-links.is-open { display: flex; }
 .site-links .site-mobile-contact {
   display: none;
 }
-.logo { font-weight: 800; letter-spacing: -0.02em; font-size: 1.05rem; color: var(--cream); }
-.logo b { font-weight: 800; color: var(--gold); }
 
 .eyebrow {
   display: inline-block;
@@ -277,9 +278,14 @@ a { color: inherit; }
 }
 .contact-copy-button:hover { background: var(--gold); color: var(--navy-900); }
 .copied { color: var(--ok); font-weight: 700; font-size: 0.9rem; min-height: 1.4em; }
-.wordmark { height: clamp(120px, 22vw, 240px); position: relative; margin-top: clamp(40px, 7vw, 80px); }
+.contact-brand-lockup { display: flex; justify-content: center; align-items: center; gap: clamp(24px, 6vw, 80px); margin-top: clamp(40px, 7vw, 80px); padding: 20px 0; }
+.contact-brand-lockup .coreprime-logo { display: block; width: auto; height: clamp(100px, 18vw, 190px); max-width: 58%; object-fit: contain; }
+.contact-brand-lockup .axios-logo { display: block; width: auto; height: clamp(100px, 18vw, 190px); max-width: 24%; object-fit: contain; }
 footer { border-top: 1px solid var(--line); padding-block: 28px calc(28px + 8px); color: var(--muted); font-size: 0.86rem; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+.footer-brand-lockup { display: flex; flex: none; align-items: center; gap: 18px; }
+.footer-brand-lockup .coreprime-logo { display: block; width: auto; height: 68px; max-width: 100px; object-fit: contain; }
+.footer-brand-lockup .axios-logo { display: block; width: auto; height: 76px; max-width: 60px; object-fit: contain; }
 
 @media (max-width: 1120px) {
   .hero-media { width: calc(100% + 32px); margin-left: -16px; }
@@ -414,6 +420,15 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
 .contact-extra .tslot { align-content: center; }
 @media (max-width: 900px) { .gallery.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } .logos { grid-template-columns: repeat(3, minmax(0, 1fr)); } .contact-extra { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 620px) { .gallery { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 420px) {
+  .brand-logos { gap: 6px; }
+  .brand-logos .coreprime-logo { max-width: 76px; }
+  .brand-logos .axios-logo { max-width: 40px; }
+  .footer-brand-lockup { gap: 12px; }
+  .footer-brand-lockup .coreprime-logo { height: 58px; max-width: 86px; }
+  .footer-brand-lockup .axios-logo { height: 64px; max-width: 50px; }
+  .contact-brand-lockup { gap: 20px; }
+}
 
 /* carousel on a frosted stage */
 .carousel-stage { position: relative; isolation: isolate; }

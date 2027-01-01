@@ -4,7 +4,8 @@ import BorderGlow from './components/BorderGlow';
 import CircularCarousel from './components/CircularCarousel';
 import GradientText from './components/GradientText';
 import SpecularButton from './components/SpecularButton';
-import TechText from './components/TechText';
+import axiosLogo from '../images/axios-ads-hub-logo.png';
+import coreprimeLogo from '../images/coreprime-logo.png';
 import heroImage from '../images/mainhero.jpg';
 import alKaramaMap from '../images/al-karama-map.png';
 
@@ -521,8 +522,9 @@ function Contact() {
         <TextSlot title="Prepare for the first conversation" sample="Share your goals, selected services or courses, intended audience and preferred markets. We can discuss the scope, approvals, responsibilities, budget and reporting approach before agreeing on the work." />
       </div>
       <div className="wrap">
-        <div className="wordmark" aria-hidden="true">
-          <TechText text="CorePrime" fontSize={220} fontWeight={700} color="#f6ecd0" accentColor="#d9b56d" intro="type" reveal="letter" guides={false} specks={10} />
+        <div className="contact-brand-lockup" role="group" aria-label="CorePrime and Axios brands">
+          <img className="coreprime-logo" src={coreprimeLogo} alt="CorePrime Marketing Management" />
+          <img className="axios-logo" src={axiosLogo} alt="Axios Ads.Hub" />
         </div>
       </div>
     </section>
@@ -563,7 +565,10 @@ export default function App() {
     <>
       <div className="topbar">
         <nav className="site-nav wrap" aria-label="Main navigation">
-          <a className="logo" href="#home" onClick={() => setMenuOpen(false)}>Core<b>Prime</b></a>
+          <a className="brand-logos" href="#home" onClick={() => setMenuOpen(false)}>
+            <img className="coreprime-logo" src={coreprimeLogo} alt="CorePrime Marketing Management" />
+            <img className="axios-logo" src={axiosLogo} alt="Axios Ads.Hub" />
+          </a>
           <button
             type="button"
             className="site-menu-toggle"
@@ -604,6 +609,10 @@ export default function App() {
 
       <footer>
         <div className="wrap">
+          <div className="footer-brand-lockup" role="group" aria-label="CorePrime and Axios brands">
+            <img className="coreprime-logo" src={coreprimeLogo} alt="CorePrime Marketing Management" />
+            <img className="axios-logo" src={axiosLogo} alt="Axios Ads.Hub" />
+          </div>
           <span>© CorePrime Marketing Management · Marketing and communications · Dubai, UAE</span>
           <span>{PHONE}</span>
         </div>
