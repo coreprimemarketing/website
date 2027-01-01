@@ -182,6 +182,14 @@ a { color: inherit; }
   margin-top: -12px;
   margin-left: calc(50% - 50vw);
 }
+.hero-media::after {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 0 82%, rgba(7, 21, 48, 0.82) 91%, #071a38 100%);
+}
 .hero-media .hero-actions {
   position: absolute;
   z-index: 3;
@@ -394,8 +402,8 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
   margin-left: calc(50% - 50vw);
   border-radius: 0;
   object-position: center 58%;
-  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.04) 5%, rgba(0, 0, 0, 0.18) 10%, rgba(0, 0, 0, 0.42) 16%, rgba(0, 0, 0, 0.72) 22%, #000 30%, #000 88%, rgba(0, 0, 0, 0.15) 96%, transparent 100%);
-  mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.04) 5%, rgba(0, 0, 0, 0.18) 10%, rgba(0, 0, 0, 0.42) 16%, rgba(0, 0, 0, 0.72) 22%, #000 30%, #000 88%, rgba(0, 0, 0, 0.15) 96%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 82%, rgba(0, 0, 0, 0.15) 94%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 82%, rgba(0, 0, 0, 0.15) 94%, transparent 100%);
 }
 .slot.logo-slot { padding: 8px; border-radius: 12px; }
 .slot.logo-slot strong { font-size: 0.8rem; }
