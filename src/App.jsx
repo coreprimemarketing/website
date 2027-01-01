@@ -89,7 +89,7 @@ function art(i, label) {
     Array.from({ length: 6 }, (_, k) => `<rect x="${230 - k * 36}" y="${60 + k * 30}" width="${170 + k * 20}" height="${170 + k * 20}" fill="none" stroke="${g}" stroke-opacity="${0.55 - k * 0.07}" stroke-width="1.5" transform="rotate(${k * 6} 300 200)"/>`).join(''),
     Array.from({ length: 6 }, (_, k) => `<path d="M${40 + k * 12} 400 A ${340 - k * 40} ${340 - k * 40} 0 0 1 400 ${40 + k * 12}" fill="none" stroke="${g}" stroke-opacity="${0.6 - k * 0.08}" stroke-width="1.6"/>`).join('')
   ][i % 6];
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#641b20"/><stop offset="1" stop-color="#2b0f12"/></linearGradient></defs>${shapes}<text x="28" y="364" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="30" fill="#f6ecd0">${label}</text></svg>`;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9A1B1E"/><stop offset="0.42" stop-color="#1d2c52"/><stop offset="1" stop-color="#0b1530"/></linearGradient></defs>${shapes}<text x="28" y="364" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="30" fill="#f6ecd0">${label}</text></svg>`;
   return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
 }
 
@@ -123,7 +123,7 @@ function TextSlot({ title, sample }) {
 function ServiceCard({ s }) {
   return (
     <div className="bg-wrap">
-      <BorderGlow backgroundColor="#2b0f12" glowColor="40 62 70" colors={['#f6ecd0', '#d9b56d', '#9A1B1E']} borderRadius={22} glowRadius={36}>
+      <BorderGlow backgroundColor="#101b38" glowColor="40 62 70" colors={['#f6ecd0', '#d9b56d', '#9A1B1E']} borderRadius={22} glowRadius={36}>
         <div className="card">
           <Slot ratio="16 / 9" label={s.title + ' image'} tip={s.img} className="in-card" />
           <span className="tag">{s.tag}</span>
@@ -320,7 +320,7 @@ function Services() {
             <span className="blob b1" aria-hidden="true" />
             <span className="blob b2" aria-hidden="true" />
             <div className="carousel">
-            <CircularCarousel items={marketItems} preset="cylinder" intro="rise" cardWidth={280} gap={110} aspectRatio={1} speed={8} captions innerShade={0.15} fadeColor="#421519" cornerRadius={18} />
+            <CircularCarousel items={marketItems} preset="cylinder" intro="rise" cardWidth={280} gap={110} aspectRatio={1} speed={8} captions innerShade={0.15} fadeColor="#16244a" cornerRadius={18} />
             </div>
           </div>
         </div>
