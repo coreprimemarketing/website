@@ -137,10 +137,9 @@ a { color: inherit; }
 .site-menu-toggle:focus-visible,
 .site-contact:focus-visible,
 .site-links a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-.brand-logos { flex: none; display: flex; align-items: center; gap: 10px; min-width: 0; text-decoration: none; }
-.brand-logos img { display: block; width: auto; object-fit: contain; }
-.brand-logos .coreprime-logo { height: clamp(46px, 5vw, 58px); max-width: 88px; }
-.brand-logos .axios-logo { height: clamp(46px, 5vw, 58px); max-width: 46px; }
+.site-brand { flex: none; display: flex; align-items: center; min-width: 0; text-decoration: none; }
+.site-brand img { display: block; width: auto; object-fit: contain; }
+.site-brand .coreprime-logo { height: clamp(46px, 5vw, 58px); max-width: 88px; }
 .site-links.is-open { display: flex; }
 .site-links .site-mobile-contact {
   display: none;
@@ -421,9 +420,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
 @media (max-width: 900px) { .gallery.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } .logos { grid-template-columns: repeat(3, minmax(0, 1fr)); } .contact-extra { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 620px) { .gallery { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 420px) {
-  .brand-logos { gap: 6px; }
-  .brand-logos .coreprime-logo { max-width: 76px; }
-  .brand-logos .axios-logo { max-width: 40px; }
+  .site-brand .coreprime-logo { max-width: 76px; }
   .footer-brand-lockup { gap: 12px; }
   .footer-brand-lockup .coreprime-logo { height: 58px; max-width: 86px; }
   .footer-brand-lockup .axios-logo { height: 64px; max-width: 50px; }

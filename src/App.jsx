@@ -565,9 +565,8 @@ export default function App() {
     <>
       <div className="topbar">
         <nav className="site-nav wrap" aria-label="Main navigation">
-          <a className="brand-logos" href="#home" onClick={() => setMenuOpen(false)}>
+          <a className="site-brand" href="#home" onClick={() => setMenuOpen(false)}>
             <img className="coreprime-logo" src={coreprimeLogo} alt="CorePrime Marketing Management" />
-            <img className="axios-logo" src={axiosLogo} alt="Axios Ads.Hub" />
           </a>
           <button
             type="button"
