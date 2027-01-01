@@ -6,7 +6,7 @@ import GradientText from './components/GradientText';
 import SpecularButton from './components/SpecularButton';
 import axiosLogo from '../images/axios-ads-hub-logo.png';
 import coreprimeLogo from '../images/coreprime-logo.png';
-import heroImage from '../images/mainhero.jpg';
+import heroImage from '../images/mainhero.png';
 import alKaramaMap from '../images/al-karama-map.png';
 
 const GOLD = ['#f6ecd0', '#d9b56d', '#b8913f', '#f6ecd0'];
