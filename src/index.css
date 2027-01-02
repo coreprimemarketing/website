@@ -394,6 +394,8 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
   margin-left: calc(50% - 50vw);
   border-radius: 0;
   object-position: center;
+  -webkit-mask-image: linear-gradient(to bottom, #000 75%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 75%, transparent 100%);
 }
 .slot.logo-slot { padding: 8px; border-radius: 12px; }
 .slot.logo-slot strong { font-size: 0.8rem; }
