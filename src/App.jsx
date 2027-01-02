@@ -6,7 +6,7 @@ import GradientText from './components/GradientText';
 import SpecularButton from './components/SpecularButton';
 import axiosLogo from '../images/axios-ads-hub-logo.png';
 import coreprimeLogo from '../images/coreprime-logo.png';
-import heroImage from '../images/mainhero.png';
+import heroImage from '../images/mainhero.webp';
 import alKaramaMap from '../images/al-karama-map.png';
 
 const GOLD = ['#f6ecd0', '#d9b56d', '#b8913f', '#f6ecd0'];
@@ -176,7 +176,7 @@ function Home() {
               </SpecularButton>
               <button type="button" className="ghost" onClick={() => go('services')}>Explore our services</button>
             </div>
-            <Slot src={heroImage} alt="Dubai skyline at dusk" ratio="21 / 9" label="Hero photo" tip="a real photo of the CorePrime team at work, or a well-lit Dubai skyline shot. Wide, 2400 px or more across, with the subject toward the centre." className="hero-slot" />
+            <Slot src={heroImage} alt="Dubai skyline at dusk" ratio="6 / 1" label="Hero photo" tip="a real photo of the CorePrime team at work, or a well-lit Dubai skyline shot. Wide, 2400 px or more across, with the subject toward the centre." className="hero-slot" />
           </div>
           <div className="hero-context">
             <div className="hero-context-origin">
